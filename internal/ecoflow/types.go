@@ -155,7 +155,7 @@ var supportedProfiles = []profileSpec{
 	{
 		Kind:          ProfileDelta2,
 		Name:          "EcoFlow DELTA 2 family",
-		Prefixes:      []string{"R331", "R335", "R351", "R354", "P341"},
+		Prefixes:      []string{"R331", "R335", "R351", "R354", "P341", "R701", "D365"},
 		PacketVersion: 0x02,
 		XORPayload:    true,
 		SupportsTime:  false,
@@ -182,7 +182,7 @@ var supportedProfiles = []profileSpec{
 	{
 		Kind:          ProfileDelta3,
 		Name:          "EcoFlow DELTA 3 family",
-		Prefixes:      []string{"P231", "D361", "P351", "D3N1", "D3M1", "D3E1", "D3U1", "D3UP", "PR11", "PR12", "PR21"},
+		Prefixes:      []string{"P231", "D361", "P351", "D3N1", "D3M1", "D3E1", "D3U1", "D3UP", "PR11", "PR12", "PR21", "P321", "P322", "D751", "D511"},
 		PacketVersion: 0x13,
 		XORPayload:    true,
 		SupportsTime:  true,
